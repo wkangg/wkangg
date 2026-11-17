@@ -7,6 +7,7 @@ I've built Discord bots, iOS tweaks, browser extensions and small self-hosted to
 
 ### 🛠 Projects
 
+- **[hivemind](https://github.com/wkangg/hivemind)** — Payment agent that prompt injection can't steer. 2nd place in GOAT Network's challenge at [Agentic Payments Hackathon Toronto](https://luma.com/0dy3tnev).
 - **[link-shortener](https://github.com/wkangg/link-shortener)** — Fast, self-hosted link shortener with built-in analytics. One process, one SQLite file.
 - **dumplingdata** — Discord bot for FRC alliance-score predictions, built on Nexus and Statbotics, with rendered scoreboards.
 - **[SnapQuest](https://github.com/wkangg/SnapQuest)** — UofTHacks 12 project.
