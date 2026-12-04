@@ -15,19 +15,6 @@ I've built Discord bots, iOS tweaks, browser extensions and small self-hosted to
 - **[Freemote](https://github.com/wkangg/Freemote)** — iOS tweak that brings BTTV, FFZ and 7TV emotes to the Twitch app. My maintained fork of [gilesgc/Freemote](https://github.com/gilesgc/Freemote).
 - **[TwitchAdBlock](https://github.com/wkangg/TwitchAdBlock)** — Ad blocker for the Twitch iOS app. My maintained fork of [level3tjg/TwitchAdBlock](https://github.com/level3tjg/TwitchAdBlock).
 
-### 🧰 Languages & tools
-
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=flat&logo=cplusplus&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![Bun](https://img.shields.io/badge/Bun-000?style=flat&logo=bun&logoColor=white)
-![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=flat&logo=cloudflare&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat&logo=sqlite&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
-
 ### 📈 Stats
 
 ![GitHub stats](https://github-stats-extended.vercel.app/api?username=wkangg&show_icons=true&include_all_commits=true&disable_animations=true&theme=dark_github&hide_border=true)
