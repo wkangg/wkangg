@@ -12,6 +12,7 @@ I've built Discord bots, iOS tweaks, browser extensions and small self-hosted to
 - **[SnapQuest](https://github.com/wkangg/SnapQuest)** — UofTHacks 12 project.
 - **[quinton](https://github.com/wkangg/quinton)** — Rewrite of [triv](https://github.com/wkangg/triv), my general-purpose Discord bot, using discord.js v14 and slash commands.
 - **[wordref](https://github.com/wkangg/wordref)** — Look up words on WordReference and get typed JSON back. [Published on npm](https://www.npmjs.com/package/wordref); my rewrite of [fega/wordreference-api](https://github.com/fega/wordreference-api).
+- **[translate-google-api](https://github.com/wkangg/translate-google-api)** — Dependency-free, fully typed Google Translate client. [Published on npm](https://www.npmjs.com/package/@william5553/translate-google-api); my rewrite of [Binhluan1234/translate-google-api](https://github.com/Binhluan1234/translate-google-api).
 - **[Freemote](https://github.com/wkangg/Freemote)** — iOS tweak that brings BTTV, FFZ and 7TV emotes to the Twitch app. My maintained fork of [gilesgc/Freemote](https://github.com/gilesgc/Freemote).
 - **[TwitchAdBlock](https://github.com/wkangg/TwitchAdBlock)** — Ad blocker for the Twitch iOS app. My maintained fork of [level3tjg/TwitchAdBlock](https://github.com/level3tjg/TwitchAdBlock).
 
